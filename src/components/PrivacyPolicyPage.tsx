@@ -87,6 +87,13 @@ export function PrivacyPolicyPage() {
             device/browser/location signals, and anonymous daily visitor counts.
             This is not advertising tracking and does not use analytics cookies.
           </li>
+          <li>
+            <span className="text-foreground">Aggregated performance metrics</span>{' '}
+            via Vercel Speed Insights: real-user page speed / responsiveness
+            signals (for example how quickly content appears and how stable the
+            layout feels). Used to operate and improve the site, not for
+            advertising.
+          </li>
         </ul>
       </section>
 
@@ -101,6 +108,10 @@ export function PrivacyPolicyPage() {
           <li>
             Automatically in production through Vercel Web Analytics when pages
             are loaded or navigated in the app (aggregated traffic only).
+          </li>
+          <li>
+            Automatically in production through Vercel Speed Insights while you
+            browse (aggregated performance metrics only).
           </li>
           <li>
             From authorised league operators who enter or upload team, player,
@@ -125,6 +136,10 @@ export function PrivacyPolicyPage() {
           <li>
             Understand overall site traffic (visitors and pageviews) so we can
             operate and improve the service.
+          </li>
+          <li>
+            Monitor real-user page performance so we can find and fix slow or
+            unstable experiences.
           </li>
         </ul>
         <p className="text-muted-foreground">
@@ -153,7 +168,8 @@ export function PrivacyPolicyPage() {
           </li>
           <li>
             <span className="text-foreground">Vercel</span> — hosts the front end
-            and provides Web Analytics (aggregated visitors and pageviews).
+            and provides Web Analytics (aggregated visitors and pageviews) and
+            Speed Insights (aggregated real-user performance metrics).
           </li>
         </ul>
         <p className="text-muted-foreground">
@@ -167,9 +183,10 @@ export function PrivacyPolicyPage() {
         <p className="text-muted-foreground">
           We use essential cookies or similar storage for sign-in sessions and
           functional local storage so the app can work (for example caching
-          league data offline). Vercel Web Analytics does not set analytics
-          cookies; visitors are counted with a short-lived request-derived hash.
-          We do not use advertising pixels or AdSense trackers.
+          league data offline). Vercel Web Analytics and Speed Insights do not
+          set advertising or analytics cookies for those products; traffic is
+          counted with a short-lived request-derived hash, and performance data
+          is aggregated. We do not use advertising pixels or AdSense trackers.
         </p>
       </section>
 
