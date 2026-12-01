@@ -79,7 +79,13 @@ export function PrivacyPolicyPage() {
             <span className="text-foreground">Technical data</span> needed to run
             the site: authentication session cookies or tokens, and browser
             local storage used for app data snapshots or similar functional
-            preferences. We do not use third-party advertising or analytics pixels.
+            preferences.
+          </li>
+          <li>
+            <span className="text-foreground">Aggregated website traffic</span>{' '}
+            via Vercel Web Analytics: page paths viewed, referrers, coarse
+            device/browser/location signals, and anonymous daily visitor counts.
+            This is not advertising tracking and does not use analytics cookies.
           </li>
         </ul>
       </section>
@@ -91,6 +97,10 @@ export function PrivacyPolicyPage() {
           <li>
             Automatically when a signed-in session is active in production (for
             the limited admin usage notices described above).
+          </li>
+          <li>
+            Automatically in production through Vercel Web Analytics when pages
+            are loaded or navigated in the app (aggregated traffic only).
           </li>
           <li>
             From authorised league operators who enter or upload team, player,
@@ -111,6 +121,10 @@ export function PrivacyPolicyPage() {
             Let the operator know about new sign-ups, daily app use, and
             end-of-session page/tab browse summaries in production (admin
             notifications only; not for advertising to you).
+          </li>
+          <li>
+            Understand overall site traffic (visitors and pageviews) so we can
+            operate and improve the service.
           </li>
         </ul>
         <p className="text-muted-foreground">
@@ -138,8 +152,8 @@ export function PrivacyPolicyPage() {
             above.
           </li>
           <li>
-            Hosting providers that serve the website (for example the platform
-            that hosts the front end).
+            <span className="text-foreground">Vercel</span> — hosts the front end
+            and provides Web Analytics (aggregated visitors and pageviews).
           </li>
         </ul>
         <p className="text-muted-foreground">
@@ -153,7 +167,9 @@ export function PrivacyPolicyPage() {
         <p className="text-muted-foreground">
           We use essential cookies or similar storage for sign-in sessions and
           functional local storage so the app can work (for example caching
-          league data offline). We do not use non-essential advertising trackers.
+          league data offline). Vercel Web Analytics does not set analytics
+          cookies; visitors are counted with a short-lived request-derived hash.
+          We do not use advertising pixels or AdSense trackers.
         </p>
       </section>
 
